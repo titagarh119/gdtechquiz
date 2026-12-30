@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'">
+<title>Quiz Portal | GD TECH ACADEMY</title>
+<meta name="description" content="GD TECH ACADEMY quiz practice and online examination portal.">
+<meta name="theme-color" content="#012870">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header id="header"></header>
+<main>
+<section class="hero"><div class="wrap"><div><h1>Welcome to GD TECH ACADEMY Quiz Portal</h1><p>Test Your Knowledge, Improve Your Skills and Build Your Confidence Through Regular Practice and Online Examinations.</p>
+<div class="actions"><a class="btn teal" href="#practice">Start Practicing</a><a class="btn ghost" href="login.html">Student Login / Register</a></div></div>
+<img src="assets/hero.webp" alt="GD Tech Academy" width="1366" height="768"></div></section>
+<div class="notices" id="notices" hidden><div class="wrap"></div></div>
+<section id="categories"><div class="wrap"><h2>Quiz Categories</h2><div class="grid" id="categoryList" data-live><p class="muted">Loading…</p></div></div></section>
+<section id="catSection" hidden><div class="wrap"><h2>Quizzes in this category</h2><div class="grid" id="catQuizzes"></div></div></section>
+<section id="popularSection"><div class="wrap"><h2>Popular Quiz Papers</h2><div class="grid" id="popular" data-live><p class="muted">Loading…</p></div></div></section>
+<section id="recentSection"><div class="wrap"><h2>Recently Added Quizzes</h2><div class="grid" id="recent" data-live><p class="muted">Loading…</p></div></div></section>
+<section id="practice"><div class="wrap"><h2>Free Practice Tests</h2><div class="grid" id="free" data-live><p class="muted">Loading…</p></div></div></section>
+<section id="exams"><div class="wrap"><h2>Timed Mock Examinations</h2><div class="grid" id="mock" data-live><p class="muted">Loading…</p></div></div></section>
+<section id="how"><div class="wrap"><h2>How It Works</h2><div class="grid"><div class="card"><h3>1. Register</h3><p class="muted">Create your student account once.</p></div><div class="card"><h3>2. Practise</h3><p class="muted">Get instant answers and explanations.</p></div><div class="card"><h3>3. Take the exam</h3><p class="muted">Attempt a timed test.</p></div><div class="card"><h3>4. Track progress</h3><p class="muted">See your results and improve.</p></div></div></div></section>
+<section id="why"><div class="wrap"><h2>Why Choose GD TECH ACADEMY?</h2><div class="grid"><div class="card"><h3>Skill focused</h3><p class="muted">Computer awareness and digital skills.</p></div><div class="card"><h3>Practice first</h3><p class="muted">Learn from explanations and retry mistakes.</p></div><div class="card"><h3>Works on your phone</h3><p class="muted">Installable and lightweight.</p></div><div class="card"><h3>Fair marking</h3><p class="muted">Scores are calculated on the server.</p></div></div></div></section>
+<section id="founder"><div class="wrap"><h2>Founder and Instructor</h2><div class="card"><img id="founderPhoto" alt="Md. Sabbir" hidden style="width:160px;border-radius:14px"><h3>Md. Sabbir</h3><p>Founder &amp; Instructor</p><p class="muted">Digital Creator | Tech Tutor | Website Designer | Video Editor | Graphics Designer</p></div></div></section>
+<section id="faq"><div class="wrap"><h2>Frequently Asked Questions</h2><details class="card" style="margin-bottom:8px"><summary>Do I need to register?</summary><p>Yes. A one-time registration is needed before you can attempt any quiz.</p></details><details class="card" style="margin-bottom:8px"><summary>I forgot my password.</summary><p>Use Forgot Password on the login page. The academy can also give you a temporary password.</p></details><details class="card" style="margin-bottom:8px"><summary>Can I take an examination offline?</summary><p>No. An internet connection is required so that the server can check the time and save your answers.</p></details><details class="card" style="margin-bottom:8px"><summary>When do I see my result?</summary><p>Immediately for most quizzes. Some examinations release results later, and written answers are checked by the teacher.</p></details><details class="card" style="margin-bottom:8px"><summary>How do I install the app?</summary><p>Android or computer: open the browser menu and choose Install app. iPhone: tap Share, then Add to Home Screen.</p></details></div></section>
+<section id="contact"><div class="wrap"><h2>Contact Information</h2><div class="card" id="contactList" data-live><p class="muted">Loading…</p></div></div></section>
+</main>
+<footer id="footer"></footer>
+<noscript><p class="wrap">Please enable JavaScript to use this portal.</p></noscript>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
